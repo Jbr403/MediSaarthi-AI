@@ -1,0 +1,160 @@
+<div class="welcome-page">
+
+  <!-- ================= TOP BAR ================= -->
+  <header class="top-bar">
+
+    <!-- Logo -->
+    <div class="brand">
+      <img
+        src="/medisarthi-logo.png"
+        alt="MediSarthi AI Logo"
+        class="logo"
+      />
+    </div>
+
+    <!-- Language -->
+    <div class="language-box">
+
+      <span class="globe">🌐</span>
+
+      <select
+        [(ngModel)]="selectedLanguage"
+        (change)="changeLanguage()"
+        aria-label="Select language"
+      >
+        <option value="English">English</option>
+        <option value="Hindi">हिन्दी</option>
+        <option value="Odia">ଓଡ଼ିଆ</option>
+        <option value="Bengali">বাংলা</option>
+        <option value="Telugu">తెలుగు</option>
+      </select>
+
+      <span class="dropdown-arrow">⌄</span>
+
+    </div>
+
+  </header>
+
+
+  <!-- ================= MAIN ================= -->
+  <main class="main-content">
+
+    <!-- Brand Name -->
+    <section class="brand-section">
+
+      <h1>MediSarthi </h1>
+<br>
+      <p>Your Health, Our Care</p>
+
+    </section>
+
+
+    <!-- Illustration -->
+    <section class="illustration-section">
+
+      <img
+        src="/take-care-health.png"
+        alt="Take care of your health"
+      />
+
+    </section>
+
+
+    <!-- Welcome -->
+    <div class="welcome-badge">
+
+      <span class="spark">✦</span>
+
+      <span>Welcome to MediSarthi</span>
+
+    </div>
+
+
+    <!-- User Selection -->
+    <section class="user-section">
+
+      <h2>Who are you?</h2>
+
+
+      <div class="user-options">
+
+        <!-- PATIENT -->
+        <button
+          type="button"
+          class="user-card"
+          [class.selected]="selectedUserType === 'patient'"
+          (click)="selectUserType('patient')"
+        >
+
+          <div class="user-icon">
+            <span>👤</span>
+          </div>
+
+          <div class="user-text">
+            <strong>I am a Patient</strong>
+          </div>
+
+          <div class="selection-arrow">
+            →
+          </div>
+
+        </button>
+
+
+        <!-- DOCTOR -->
+        <button
+          type="button"
+          class="user-card"
+          [class.selected]="selectedUserType === 'doctor'"
+          (click)="selectUserType('doctor')"
+        >
+
+          <div class="user-icon doctor-icon">
+            <span>👨‍⚕️</span>
+          </div>
+
+          <div class="user-text">
+            <strong>I am a Doctor</strong>
+          </div>
+
+          <div class="selection-arrow">
+            →
+          </div>
+
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- Get Started -->
+    <button
+      type="button"
+      class="get-started"
+      (click)="getStarted()"
+    >
+
+      <span>Get Started</span>
+
+      <span class="start-arrow">→</span>
+
+    </button>
+
+
+    <!-- Privacy -->
+    <p class="privacy">
+
+      <span class="lock">🔒</span>
+
+      Your information is private
+
+    </p>
+
+  </main>
+
+
+  <!-- Decorative bottom shape -->
+  <div class="bottom-decoration"></div>
+
+</div>

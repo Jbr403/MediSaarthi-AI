@@ -1,0 +1,371 @@
+<div class="doctor-auth-page">
+
+  <!-- TOP NAVIGATION -->
+
+  <div class="top-navigation">
+
+    <button
+      type="button"
+      class="back-button"
+      (click)="goBack()"
+    >
+      ← Back
+    </button>
+
+    <span class="welcome-text">
+      WELCOME
+    </span>
+
+  </div>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main class="login-container">
+
+
+    <!-- LOGIN / REGISTER -->
+
+    <div class="auth-tabs">
+
+      <button
+        type="button"
+        class="tab-button"
+        [class.active]="isLogin"
+        (click)="showLogin()"
+      >
+        LOGIN
+      </button>
+
+
+      <button
+        type="button"
+        class="tab-button"
+        [class.active]="!isLogin"
+        (click)="showRegister()"
+      >
+        REGISTER
+      </button>
+
+    </div>
+
+
+    <!-- ================= LOGIN ================= -->
+
+    <form
+      *ngIf="isLogin"
+      class="login-form"
+      (ngSubmit)="login()"
+    >
+
+      <!-- DOCTOR ID / EMAIL -->
+
+      <div class="form-group">
+
+        <label for="doctorId">
+          Doctor ID / Email
+        </label>
+
+        <input
+          id="doctorId"
+          type="text"
+          name="doctorId"
+          [(ngModel)]="loginData.doctorId"
+          placeholder="Enter Doctor ID or email"
+          required
+        />
+
+      </div>
+
+
+      <!-- PASSWORD -->
+
+      <div class="form-group">
+
+        <label for="doctorPassword">
+          Password
+        </label>
+
+        <div class="password-wrapper">
+
+          <input
+            id="doctorPassword"
+            [type]="showPassword ? 'text' : 'password'"
+            name="doctorPassword"
+            [(ngModel)]="loginData.password"
+            placeholder="Enter your password"
+            required
+          />
+
+          <button
+            type="button"
+            class="show-password"
+            (click)="togglePassword()"
+          >
+            {{ showPassword ? 'Hide' : 'Show' }}
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- FORGOT PASSWORD -->
+
+      <div class="forgot-container">
+
+        <button
+          type="button"
+          class="forgot-button"
+          (click)="forgotPassword()"
+        >
+          Forgot Password?
+        </button>
+
+      </div>
+
+
+      <!-- LOGIN -->
+
+      <button
+        type="submit"
+        class="login-button"
+      >
+
+        <span>
+          Login
+        </span>
+
+        <span class="arrow">
+          →
+        </span>
+
+      </button>
+
+    </form>
+
+
+    <!-- ================= REGISTER ================= -->
+
+    <form
+      *ngIf="!isLogin"
+      class="login-form"
+      (ngSubmit)="register()"
+    >
+
+      <!-- FULL NAME -->
+
+      <div class="form-group">
+
+        <label for="doctorName">
+          Full Name
+        </label>
+
+        <input
+          id="doctorName"
+          type="text"
+          name="doctorName"
+          [(ngModel)]="registerData.fullName"
+          placeholder="Enter your full name"
+          required
+        />
+
+      </div>
+
+
+      <!-- DOCTOR ID -->
+
+      <div class="form-group">
+
+        <label for="registerDoctorId">
+          Doctor ID
+        </label>
+
+        <input
+          id="registerDoctorId"
+          type="text"
+          name="registerDoctorId"
+          [(ngModel)]="registerData.doctorId"
+          placeholder="Enter your Doctor ID"
+          required
+        />
+
+      </div>
+
+
+      <!-- EMAIL -->
+
+      <div class="form-group">
+
+        <label for="doctorEmail">
+          Email
+        </label>
+
+        <input
+          id="doctorEmail"
+          type="email"
+          name="doctorEmail"
+          [(ngModel)]="registerData.email"
+          placeholder="Enter your email"
+          required
+        />
+
+      </div>
+
+
+      <!-- PASSWORD -->
+
+      <div class="form-group">
+
+        <label for="doctorRegisterPassword">
+          Password
+        </label>
+
+        <input
+          id="doctorRegisterPassword"
+          type="password"
+          name="doctorRegisterPassword"
+          [(ngModel)]="registerData.password"
+          placeholder="Create a password"
+          required
+        />
+
+      </div>
+
+
+      <!-- CONFIRM PASSWORD -->
+
+      <div class="form-group">
+
+        <label for="doctorConfirmPassword">
+          Confirm Password
+        </label>
+
+        <input
+          id="doctorConfirmPassword"
+          type="password"
+          name="doctorConfirmPassword"
+          [(ngModel)]="registerData.confirmPassword"
+          placeholder="Confirm your password"
+          required
+        />
+
+      </div>
+
+
+      <!-- TERMS -->
+
+      <label class="terms">
+
+        <input
+          type="checkbox"
+          name="doctorTerms"
+          [(ngModel)]="registerData.termsAccepted"
+          required
+        />
+
+        <span>
+          I agree to the Terms & Privacy Policy
+        </span>
+
+      </label>
+
+
+      <!-- REGISTER -->
+
+      <button
+        type="submit"
+        class="login-button"
+      >
+
+        <span>
+          Create Account
+        </span>
+
+        <span class="arrow">
+          →
+        </span>
+
+      </button>
+
+    </form>
+
+
+    <!-- DIVIDER -->
+
+    <div class="divider">
+
+      <span></span>
+
+      <p>
+        or continue with
+      </p>
+
+      <span></span>
+
+    </div>
+
+
+    <!-- SOCIAL -->
+
+    <div class="social-buttons">
+
+      <button
+        type="button"
+        (click)="socialLogin('Google')"
+      >
+
+        <strong>G</strong>
+
+        Google
+
+      </button>
+
+
+      <button
+        type="button"
+        (click)="socialLogin('Apple')"
+      >
+
+        <strong>●</strong>
+
+        Apple
+
+      </button>
+
+    </div>
+
+
+    <!-- SWITCH -->
+
+    <p class="switch-text">
+
+      <span *ngIf="isLogin">
+        Don't have an account?
+      </span>
+
+      <span *ngIf="!isLogin">
+        Already have an account?
+      </span>
+
+      <button
+        type="button"
+        (click)="toggleAuthMode()"
+      >
+        {{ isLogin ? 'Register' : 'Login' }}
+      </button>
+
+    </p>
+
+
+    <!-- PRIVACY -->
+
+    <p class="privacy">
+
+      🔒 Your professional information is secure.
+
+    </p>
+
+  </main>
+
+</div>

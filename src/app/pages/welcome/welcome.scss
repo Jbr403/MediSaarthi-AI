@@ -1,0 +1,846 @@
+/* ==================================================
+   MEDISARTHI AI
+   WELCOME SCREEN
+   ================================================== */
+
+
+/* ---------- Colors ---------- */
+
+$teal: #15958a;
+$teal-dark: #107a71;
+$teal-light: #e8f7f5;
+
+$text-dark: #173b4b;
+$text-medium: #617986;
+$text-light: #879ba3;
+
+$border: #d8eeeb;
+
+$white: #ffffff;
+
+$background: #ffffff;
+
+
+/* ==================================================
+   PAGE
+   ================================================== */
+
+.welcome-page {
+
+  min-height: 100vh;
+
+  width: 100%;
+
+  position: relative;
+
+  overflow-x: hidden;
+
+  background: $background;
+
+  color: $text-dark;
+
+  font-family:
+    "Inter",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+}
+
+
+/* ==================================================
+   TOP BAR
+   ================================================== */
+
+.top-bar {
+  width: 100%;
+  max-width: 500px; /* Matches your main content width */
+  box-sizing: border-box;
+  padding: 20px 24px 0;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Keeps logo on left, language dropdown on right within bounds */
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 140px; /* Adjusted from 500px so it fits nicely on the page */
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ==================================================
+   LANGUAGE
+   ================================================== */
+
+.language-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border: 1px solid #dcebea;
+  border-radius: 20px;
+  background: #f7fbfa;
+}
+
+
+.globe {
+
+  font-size: 17px;
+
+  line-height: 1;
+}
+
+
+.language-box select {
+
+  flex: 1;
+
+  height: 200%;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: $text-dark;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  appearance: none;
+
+}
+
+.language-selector {
+  margin-top: 0;
+  margin-left: 12px;
+}
+
+.dropdown-arrow {
+
+  color: $text-medium;
+
+  font-size: 17px;
+
+  pointer-events: none;
+
+}
+
+
+/* ==================================================
+   MAIN
+   ================================================== */
+
+.main-content {
+
+  width: 100%;
+
+  max-width: 500px;
+
+  padding: 0 24px 35px;
+
+  box-sizing: border-box;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+}
+
+
+/* ==================================================
+   BRAND NAME
+   ================================================== */
+.brand-section {
+  display: flex;
+  flex-direction: column; /* Changed from row to stack the tagline underneath */
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.brand-section h1 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+  font-weight: 750;
+  color: $teal;
+}
+
+.brand-section p {
+  margin: 8px 0 0; /* Adds clean spacing below MediSarthi */
+  font-size: 16px;
+  font-weight: 450;
+  color: $text-medium;
+}
+
+/* ==================================================
+   HEALTH IMAGE
+   ================================================== */
+
+.illustration-section {
+
+  width: 100%;
+
+  max-width: 450px;
+
+  height: 245px;
+
+  margin-top: 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  overflow: hidden;
+
+}
+
+
+.illustration-section img {
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: contain;
+
+  filter:
+    drop-shadow(
+      0 12px 20px
+      rgba(21, 100, 92, 0.08)
+    );
+
+}
+
+
+/* ==================================================
+   WELCOME BADGE
+   ================================================== */
+
+.welcome-badge {
+
+  width: 100%;
+
+  max-width: 390px;
+
+  min-height: 54px;
+
+  box-sizing: border-box;
+
+  padding: 10px 20px;
+
+  border-radius: 28px;
+
+  background:
+    linear-gradient(
+      100deg,
+      #edfafa,
+      #f7fcfb
+    );
+
+  border: 1px solid #e0f1ef;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  color: $teal-dark;
+
+  font-size: 16px;
+
+  font-weight: 650;
+
+  box-shadow:
+    0 4px 15px
+    rgba(20, 100, 92, 0.04);
+
+}
+
+
+.spark {
+
+  font-size: 21px;
+
+  color: $teal;
+
+}
+
+
+/* ==================================================
+   USER SECTION
+   ================================================== */
+
+.user-section {
+
+  width: 100%;
+
+  margin-top: 22px;
+
+}
+
+
+.user-section h2 {
+
+  margin: 0 0 14px;
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  color: $text-dark;
+
+}
+
+
+/* ==================================================
+   USER OPTIONS
+   ================================================== */
+
+.user-options {
+
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+
+}
+
+
+/* ==================================================
+   USER CARD
+   ================================================== */
+
+.user-card {
+
+  width: 100%;
+
+  min-height: 78px;
+
+  padding: 10px 16px;
+
+  box-sizing: border-box;
+
+  border-radius: 15px;
+
+  border: 1.5px solid $border;
+
+  background: $white;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  font-family: inherit;
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+
+}
+
+
+.user-card:hover {
+
+  transform: translateY(-2px);
+
+  border-color: #a8dcd6;
+
+  box-shadow:
+    0 8px 20px
+    rgba(20, 100, 92, 0.08);
+
+}
+
+
+.user-card.selected {
+
+  border-color: $teal;
+
+  background: #fbfefd;
+
+  box-shadow:
+    0 7px 20px
+    rgba(21, 149, 138, 0.08);
+
+}
+
+
+/* ==================================================
+   USER ICON
+   ================================================== */
+
+.user-icon {
+
+  width: 55px;
+
+  height: 55px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: $teal-light;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+}
+
+
+.user-icon span {
+
+  font-size: 27px;
+
+}
+
+
+.doctor-icon {
+
+  background: #eaf7f6;
+
+}
+
+
+/* ==================================================
+   USER TEXT
+   ================================================== */
+
+.user-text {
+
+  flex: 1;
+
+}
+
+
+.user-text strong {
+
+  font-size: 17px;
+
+  font-weight: 650;
+
+  color: $text-dark;
+
+}
+
+
+/* ==================================================
+   ARROW
+   ================================================== */
+
+.selection-arrow {
+
+  font-size: 28px;
+
+  font-weight: 400;
+
+  color: $teal;
+
+  padding-right: 3px;
+
+  transition:
+    transform 0.2s ease;
+
+}
+
+
+.user-card:hover .selection-arrow {
+
+  transform: translateX(4px);
+
+}
+
+
+/* ==================================================
+   GET STARTED
+   ================================================== */
+
+.get-started {
+
+  width: 100%;
+
+  height: 57px;
+
+  margin-top: 20px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      100deg,
+      #15958a,
+      #178f86
+    );
+
+  color: $white;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 13px;
+
+  font-family: inherit;
+
+  font-size: 18px;
+
+  font-weight: 650;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 9px 22px
+    rgba(21, 149, 138, 0.20);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+
+}
+
+
+.get-started:hover {
+
+  transform: translateY(-2px);
+
+  background: $teal-dark;
+
+  box-shadow:
+    0 13px 28px
+    rgba(21, 149, 138, 0.25);
+
+}
+
+
+.get-started:active {
+
+  transform: translateY(0);
+
+}
+
+
+.start-arrow {
+
+  font-size: 24px;
+
+  transition:
+    transform 0.2s ease;
+
+}
+
+
+.get-started:hover .start-arrow {
+
+  transform: translateX(5px);
+
+}
+
+
+/* ==================================================
+   PRIVACY
+   ================================================== */
+
+.privacy {
+
+  margin: 14px 0 0;
+
+  color: $text-medium;
+
+  font-size: 11px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+}
+
+
+.lock {
+
+  font-size: 14px;
+
+}
+
+
+/* ==================================================
+   BOTTOM DECORATION
+   ================================================== */
+
+.bottom-decoration {
+
+  position: fixed;
+
+  bottom: -90px;
+
+  left: -10%;
+
+  width: 120%;
+
+  height: 150px;
+
+  background: #f1faf9;
+
+  border-radius: 50% 50% 0 0;
+
+  z-index: -1;
+
+}
+
+
+/* ==================================================
+   TABLET / DESKTOP
+   ================================================== */
+
+@media (min-width: 700px) {
+
+  .welcome-page {
+
+    background:
+      radial-gradient(
+        circle at 50% 25%,
+        #f5fcfb 0,
+        #ffffff 45%
+      );
+
+  }
+
+  .main-content {
+
+    max-width: 500px;
+
+  }
+
+}
+
+
+/* ==================================================
+   MOBILE
+   ================================================== */
+
+@media (max-width: 600px) {
+
+  .top-bar {
+
+    padding:
+      16px
+      18px
+      0;
+
+  }
+
+
+  .logo {
+
+    width: 58px;
+
+    height: 58px;
+
+  }
+
+
+  .language-box {
+
+    height: 40px;
+
+    min-width: 118px;
+
+  }
+
+
+  .brand-section h1 {
+
+    font-size: 35px;
+
+  }
+
+
+  .brand-section p {
+
+    font-size: 15px;
+
+  }
+
+
+  .illustration-section {
+
+    height: 200px;
+
+    margin-top: 10px;
+
+  }
+
+
+  .welcome-badge {
+
+    min-height: 48px;
+
+    font-size: 14px;
+
+  }
+
+
+  .user-section h2 {
+
+    font-size: 22px;
+
+  }
+
+
+  .user-card {
+
+    min-height: 70px;
+
+  }
+
+
+  .user-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+  }
+
+
+  .user-icon span {
+
+    font-size: 23px;
+
+  }
+
+
+  .user-text strong {
+
+    font-size: 15px;
+
+  }
+
+
+  .selection-arrow {
+
+    font-size: 24px;
+
+  }
+
+
+  .get-started {
+
+    height: 52px;
+
+    font-size: 16px;
+
+  }
+
+}
+
+
+/* ==================================================
+   SMALL PHONES
+   ================================================== */
+
+@media (max-width: 380px) {
+
+  .top-bar {
+
+    padding-left: 14px;
+
+    padding-right: 14px;
+
+  }
+
+
+  .main-content {
+
+    padding-left: 16px;
+
+    padding-right: 16px;
+
+  }
+
+
+  .brand-section h1 {
+
+    font-size: 31px;
+
+  }
+
+
+  .brand-section p {
+
+    font-size: 14px;
+
+  }
+
+
+  .illustration-section {
+
+    height: 170px;
+
+  }
+
+
+  .welcome-badge {
+
+    font-size: 13px;
+
+  }
+
+
+  .user-card {
+
+    min-height: 64px;
+
+  }
+
+}
