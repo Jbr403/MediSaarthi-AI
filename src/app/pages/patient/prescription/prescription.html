@@ -1,0 +1,59 @@
+<div class="upload-container">
+  
+  <!-- Top Navigation -->
+  <div class="top-nav">
+    <button class="back-btn" (click)="goBack()">← Back</button>
+  </div>
+
+  <!-- Header -->
+  <header class="upload-header">
+    
+    <h1>Previous Medical History</h1>
+    <p>Upload your past prescriptions or medical reports for AI analysis, or skip if this is your first visit.</p>
+  </header>
+
+  <!-- Upload Card / State Machine -->
+  <div class="upload-card" *ngIf="!isAnalyzing && !analysisComplete">
+    
+    <div class="dropzone">
+      <div class="icon">📁</div>
+      <h3>Drag & drop your prescription here</h3>
+      <p>Supports PDF, JPG, PNG up to 10MB</p>
+      <input type="file" (change)="onFileSelected($event)" accept=".pdf,image/*" #fileInput hidden />
+      <button class="browse-btn" (click)="fileInput.click()">Browse Files</button>
+    </div>
+
+    <div *ngIf="selectedFile" class="file-info">
+      <span>Selected: {{ selectedFile.name }}</span>
+    </div>
+
+    <div class="action-footer">
+      <button class="skip-btn" (click)="skipUpload()">Skip (First Time Visitor)</button>
+      <button class="submit-btn" [disabled]="!selectedFile" (click)="uploadAndAnalyze()">Upload & Analyze →</button>
+    </div>
+
+  </div>
+
+  <!-- Loading / AI Analyzing State -->
+  <div class="loading-state" *ngIf="isAnalyzing">
+    <div class="spinner"></div>
+    <h3>MediSarthi AI is analyzing your medical context...</h3>
+    <p>Reviewing symptoms, history, and generating pre-consultation insights.</p>
+  </div>
+
+  <!-- AI Report & Doctor Approval Screen -->
+  <div class="report-card" *ngIf="analysisComplete">
+    <div class="report-header-badge">✨ AI Preliminary Analysis Complete</div>
+    <h2>Prescription Analyzed Successfully</h2>
+    <p class="subtext">Your past medical history has been reviewed and compiled for the doctor.</p>
+    
+    <div class="report-box">
+      <div class="report-item"><strong>Status:</strong> Ready for Doctor Consultation</div>
+      <div class="report-item"><strong>AI Notes:</strong> Historical context captured successfully.</div>
+    </div>
+
+    <!-- Directs to doctor schedule after analysis -->
+    <button class="finish-btn" (click)="proceedToDoctors()">Proceed to Available Doctors →</button>
+  </div>
+
+</div>

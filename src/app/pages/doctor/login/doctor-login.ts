@@ -6,12 +6,7 @@ import { Router } from '@angular/router';
 @Component({
   selector: 'app-doctor-login',
   standalone: true,
-
-  imports: [
-    CommonModule,
-    FormsModule
-  ],
-
+  imports: [CommonModule, FormsModule],
   templateUrl: './doctor-login.html',
   styleUrl: './doctor-login.scss'
 })
@@ -30,9 +25,9 @@ export class DoctorLoginComponent {
 
   loginData = {
 
-    doctorId: '',
+    doctorId: '101',
 
-    password: ''
+    password: 'abc@12'
 
   };
 
@@ -112,29 +107,18 @@ export class DoctorLoginComponent {
   // DOCTOR LOGIN
   // ==========================================
 
-  login(): void {
+ login(): void {
+    console.log('Doctor Login');
+    console.log('Doctor ID:', this.loginData.doctorId);
 
-    console.log(
-      'Doctor Login'
-    );
+    // Simple validation check before routing
+    if (!this.loginData.doctorId || !this.loginData.password) {
+      alert('Please enter both Doctor ID and Password.');
+      return;
+    }
 
-    console.log(
-      'Doctor ID:',
-      this.loginData.doctorId
-    );
-
-    /*
-      Backend authentication
-      will be connected later.
-
-      Successful login:
-
-      → Doctor Dashboard
-    */
-
-    // Later:
-    // this.router.navigate(['/doctor/dashboard']);
-
+    // 🚀 Successfully route to the Doctor Dashboard
+    this.router.navigate(['/doctor/dashboard']);
   }
 
 

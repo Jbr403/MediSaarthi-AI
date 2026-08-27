@@ -1,1 +1,47 @@
-<p>home works!</p>
+<div class="patient-home-container">
+  
+  <!-- Back Button Top Bar -->
+  <div class="top-nav-bar">
+    <button class="back-btn" (click)="goBack()">
+      ← Back
+    </button>
+  </div>
+
+
+    <h1 class="welcome-title">Welcome, Patient</h1>
+    <p class="welcome-subtitle">How would you like to proceed with your care today?</p>
+
+  <!-- Care Triage Banner Section -->
+  <div class="care-triage-section">
+    
+    <!-- Option 1: Consult a Doctor -->
+    <div class="triage-card doctor-card" (click)="bookConsultation()">
+      <div class="card-icon-wrapper doctor-icon-bg">
+        <span class="decorative-icon">👨‍⚕️</span>
+      </div>
+      <div class="card-content">
+        <h3>Consult a Doctor</h3>
+        <p>Book an appointment or live consultation with certified medical experts.</p>
+      </div>
+      <div class="arrow-wrapper">
+        <span class="arrow-icon">→</span>
+      </div>
+    </div>
+
+    <!-- Option 2: Chat with AI -->
+    <div class="triage-card ai-card" (click)="openAiChat()">
+      <div class="card-icon-wrapper ai-icon-bg">
+        <span class="decorative-icon">🤖</span>
+      </div>
+      <div class="card-content">
+        <h3>Chat with MediSarthi AI</h3>
+        <p>Got a minor symptom? Get instant preliminary guidance and symptom analysis.</p>
+      </div>
+      <div class="arrow-wrapper">
+        <span class="arrow-icon">→</span>
+      </div>
+    </div>
+
+  </div>
+
+</div>

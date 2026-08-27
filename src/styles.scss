@@ -1,1 +1,70 @@
-/* You can add global styles to this file, and also import other style files */
+/* ==========================================
+   MEDISARTHI GLOBAL THEME & VARIABLES
+   ========================================== */
+:root {
+  --primary-teal: #15958a;      /* MediSarthi Teal (Buttons, Primary Accents) */
+  --primary-teal-dark: #15958a; /* Darker Teal for Hover states */
+  --teal-light: #f0fdfa;        /* Soft teal background tint */
+  --text-main: #15958a;         /* Deep Navy for Headings/Text */
+  --text-muted: #64748b;        /* Slate gray for secondary text */
+  --bg-main: #f8fafc;           /* Light background for pages */
+  --card-bg: #ffffff;           /* Clean white cards */
+  --border-color: #ccfbf1;      /* Light teal border accents */
+}
+
+/* Apply global font and background to all pages */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+}
+
+/* Global Headings */
+h1, h2, h3 {
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+/* Global Primary Action Buttons (Teal) */
+button, .btn {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.department-selection-container, :host {
+  padding: 30px;
+  background-color: var(--bg-main, #f8fafc);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  h2 {
+    color: var(--text-main, #0f172a);
+    font-weight: 700;
+  }
+
+  p {
+    color: var(--text-muted, #64748b);
+  }
+
+  /* Department Cards styling to match MediSarthi brand */
+  .department-card, .card {
+    background: var(--card-bg, #ffffff);
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    transition: all 0.2s ease-in-out;
+
+    &:hover {
+      border-color: var(--primary-teal, #0d9488);
+      box-shadow: 0 10px 15px -3px rgba(13, 148, 136, 0.05);
+    }
+
+    h3, h4 {
+      color: var(--text-main, #0f172a);
+    }
+  }
+
+  /* Back or Step indicators */
+  .step-indicator, .back-btn {
+    color: var(--primary-teal, #0d9488);
+  }
+}

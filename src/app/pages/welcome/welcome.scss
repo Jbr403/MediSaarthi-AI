@@ -844,3 +844,136 @@ $background: #ffffff;
   }
 
 }
+/* ==========================================
+   AI ASSISTANT BADGE & HELPLINE STYLES
+   ========================================== */
+
+.ai-assistant-badge {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: #f0f7f6;
+  border: 1px solid #d2dedb;
+  border-radius: 20px;
+  color: #107a71;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.helpline-section {
+  margin-top: 18px;
+  text-align: center;
+  color: #617986;
+  font-size: 12px;
+
+  strong {
+    color: #173b4b;
+    font-weight: 700;
+  }
+}
+.privacy-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px; /* Space between the privacy note and the helpline */
+  margin: 14px 0 0;
+}
+
+.privacy {
+  margin: 0;
+  color: $text-medium;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.lock {
+  font-size: 14px;
+}
+
+.helpline-info {
+  color: $text-medium;
+  font-size: 11px;
+  text-align: center;
+  
+  strong {
+    color: $text-dark;
+    font-weight: 650;
+  }
+}
+.top-bar {
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+  padding: 20px 24px 0;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start; /* Aligns items nicely to the top */
+  justify-content: space-between;
+}
+
+.top-right-controls {
+  display: flex;
+  flex-direction: column; /* Stacked vertically */
+  align-items: flex-end;   /* Aligned to the right side */
+  gap: 8px;                /* Space between language box and AI assistant */
+}
+
+.ai-assistant-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #f0f7f6;
+  border: 1px solid #d2dedb;
+  border-radius: 20px;
+  color: #107a71;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.top-bar {
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+  padding: 20px 24px 0;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top-controls-group {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Controls the small gap between them */
+}
+
+/* Standalone AI Assistant Button */
+.ai-assistant-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: #f0f7f6;
+  border: 1px solid #d2dedb;
+  border-radius: 20px; /* Matches rounded pill shape style */
+  color: #107a71;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  outline: none;
+  transition: background 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    background: #e2f0ee;
+    border-color: #b9d3cf;
+  }
+}

@@ -1,0 +1,199 @@
+.upload-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 30px auto 60px auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.top-nav {
+  margin-bottom: 20px;
+  .back-btn {
+    background: transparent;
+    border: none;
+    color: #5c768d;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    &:hover { color: #0f4c5c; }
+  }
+}
+
+.upload-header {
+  margin-bottom: 30px;
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f0f7f6;
+    border: 1px solid #d2dedb;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+    span { color: #0f4c5c; font-size: 13px; font-weight: 650; }
+  }
+  h1 { color: #0f4c5c; font-size: 36px; font-weight: 800; margin-bottom: 8px; }
+  p { color: #5c768d; font-size: 16px; }
+}
+
+.upload-card {
+  background: #ffffff;
+  border: 2px solid #e2ece9;
+  border-radius: 20px;
+  padding: 36px;
+  box-shadow: 0 6px 20px rgba(15, 76, 92, 0.03);
+
+  .dropzone {
+    border: 2px dashed #cbd5e1;
+    border-radius: 14px;
+    padding: 40px 20px;
+    text-align: center;
+    background: #f8fafc;
+    margin-bottom: 20px;
+
+    .icon { font-size: 40px; margin-bottom: 10px; }
+    h3 { color: #0f4c5c; font-size: 18px; margin-bottom: 6px; }
+    p { color: #64748b; font-size: 14px; margin-bottom: 16px; }
+
+    .browse-btn {
+      background: #e2ece9;
+      color: #0f4c5c;
+      border: none;
+      padding: 10px 20px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      &:hover { background: #cbd5e1; }
+    }
+  }
+
+  .file-info {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #0f4c5c;
+    font-weight: 600;
+  }
+
+  .action-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e2ece9;
+    padding-top: 24px;
+
+    .skip-btn {
+      background: transparent;
+      border: 2px solid #cbd5e1;
+      color: #64748b;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      &:hover { border-color: #0f4c5c; color: #0f4c5c; }
+    }
+
+    .submit-btn {
+      background: #0f4c5c;
+      color: #ffffff;
+      border: none;
+      padding: 12px 24px;
+      font-size: 15px;
+      font-weight: 650;
+      border-radius: 10px;
+      cursor: pointer;
+      &:disabled { opacity: 0.6; cursor: not-allowed; }
+      &:hover:not(:disabled) { background: #0b3743; }
+    }
+  }
+}
+
+.loading-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 2px solid #e2ece9;
+
+  .spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid #e2ece9;
+    border-top: 4px solid #0f4c5c;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px auto;
+  }
+  h3 { color: #0f4c5c; font-size: 20px; margin-bottom: 8px; }
+  p { color: #5c768d; font-size: 15px; }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.report-card {
+  background: #ffffff;
+  border: 2px solid #e2ece9;
+  border-radius: 20px;
+  padding: 36px;
+  text-align: center;
+
+  .report-header-badge {
+    display: inline-block;
+    background: #f0f7f6;
+    color: #0f4c5c;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 650;
+    margin-bottom: 12px;
+  }
+
+  h2 { color: #0f4c5c; font-size: 28px; margin-bottom: 8px; }
+  .subtext { color: #5c768d; font-size: 15px; margin-bottom: 24px; }
+
+  .report-box {
+    background: #f8fafc;
+    border: 1px solid #e2ece9;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    margin-bottom: 24px;
+
+    .report-item {
+      font-size: 14px;
+      color: #334155;
+      margin-bottom: 10px;
+      &:last-child { margin-bottom: 0; }
+    }
+  }
+
+  .finish-btn {
+    background: #0f4c5c;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 650;
+    border-radius: 12px;
+    cursor: pointer;
+    &:hover { background: #0b3743; }
+  }
+}
+.upload-header {
+  margin-bottom: 30px;
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f0f7f6;
+    border: 1px solid #d2dedb;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+    span { color: #15958a; font-size: 13px; font-weight: 650; }
+  }
+  h1 { color: #15958a; font-size: 36px; font-weight: 800; margin-bottom: 8px; }
+  p { color: #5c768d; font-size: 18px; }
+}

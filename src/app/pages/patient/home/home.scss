@@ -1,0 +1,394 @@
+.patient-home-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.dashboard-header {
+  margin-bottom: 36px;
+  text-align: left;
+  
+  .welcome-title {
+    color: #15958a; /* Rich medical teal theme color */
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+  
+  .welcome-subtitle {
+    color: #5c768d;
+    font-size: 40px;
+    font-weight: 400;
+  }
+}
+
+.care-triage-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.triage-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 30px;
+  background: #ffffff;
+  border: 2px solid #e2ece9;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.75, 0.8, 0.25, 1);
+  box-shadow: 0 4px 15px rgba(15, 76, 92, 0.04);
+
+  &:hover {
+    border-color: #0f4c5c;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(15, 76, 92, 0.08);
+
+    .arrow-icon {
+      transform: translateX(6px);
+      color: #0f4c5c;
+    }
+  }
+
+  .card-icon-wrapper {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 24px;
+    box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.6);
+
+    .decorative-icon {
+      font-size: 38px;
+    }
+  }
+
+  .doctor-icon-bg {
+    background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  }
+
+  .ai-icon-bg {
+    background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%);
+  }
+
+  .card-content {
+    flex-grow: 1;
+
+    h3 {
+      margin: 0 0 6px 0;
+      color: #0f4c5c;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0;
+      color: #64748b;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+  }
+
+  .arrow-wrapper {
+    margin-left: 20px;
+    
+    .arrow-icon {
+      font-size: 22px;
+      color: #94a3b8;
+      font-weight: bold;
+      transition: all 0.2s ease;
+      display: inline-block;
+    }
+  }
+}
+.patient-home-container {
+  width: 100%;
+  max-width: 960px; /* Expanded container width */
+  margin: 50px auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.dashboard-header {
+  margin-bottom: 40px;
+  text-align: left;
+  
+  .welcome-title {
+    color: #0f4c5c;
+    font-size: 40px; /* Larger title */
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+  }
+  
+  .welcome-subtitle {
+    color: #5c768d;
+    font-size: 18px; /* Larger subtitle */
+    font-weight: 400;
+  }
+}
+
+.care-triage-section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px; /* Increased gap between cards */
+}
+
+.triage-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 36px 40px; /* Much larger internal padding */
+  min-height: 140px; /* Forced larger height */
+  background: #ffffff;
+  border: 2px solid #e2ece9;
+  border-radius: 20px; /* Softer, larger rounded corners */
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 6px 20px rgba(15, 76, 92, 0.05);
+
+  &:hover {
+    border-color: #0f4c5c;
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(15, 76, 92, 0.1);
+
+    .arrow-icon {
+      transform: translateX(8px);
+      color: #0f4c5c;
+    }
+  }
+
+  .card-icon-wrapper {
+    width: 88px; /* Bigger icon container */
+    height: 88px;
+    min-width: 88px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 32px;
+    box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.8);
+
+    .decorative-icon {
+      font-size: 46px; /* Larger emoji icon */
+    }
+  }
+
+  .doctor-icon-bg {
+    background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  }
+
+  .ai-icon-bg {
+    background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%);
+  }
+
+  .card-content {
+    flex-grow: 1;
+
+    h3 {
+      margin: 0 0 8px 0;
+      color: #0f4c5c;
+      font-size: 24px; /* Larger heading */
+      font-weight: 750;
+    }
+
+    p {
+      margin: 0;
+      color: #64748b;
+      font-size: 16px; /* Larger body text */
+      line-height: 1.5;
+    }
+  }
+
+  .arrow-wrapper {
+    margin-left: 24px;
+    
+    .arrow-icon {
+      font-size: 28px; /* Larger arrow */
+      color: #94a3b8;
+      font-weight: bold;
+      transition: all 0.2s ease;
+      display: inline-block;
+    }
+  }
+}
+.patient-home-container {
+  width: 100%;
+  max-width: 960px;
+  margin: 30px auto 60px auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.top-nav-bar {
+  margin-bottom: 20px;
+
+  .back-btn {
+    background: transparent;
+    border: none;
+    color: #5c768d;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: #0f4c5c;
+    }
+  }
+}
+
+.dashboard-header {
+  margin-bottom: 36px;
+  text-align: left;
+  
+  /* The custom pill badge style matching your image */
+  .welcome-badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f0f7f6;
+    border: 1px solid #d2dedb;
+    padding: 8px 20px;
+    border-radius: 50px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+
+    .badge-icon {
+      color: #0f4c5c;
+      font-size: 14px;
+      margin-right: 8px;
+    }
+
+    .badge-text {
+      color: #0f4c5c;
+      font-size: 15px;
+      font-weight: 650;
+      letter-spacing: -0.2px;
+    }
+  }
+
+  .welcome-title {
+    color: #0f4c5c;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+  }
+  
+  .welcome-subtitle {
+    color: #5c768d;
+    font-size: 18px;
+    font-weight: 400;
+  }
+}
+
+.care-triage-section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.triage-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 36px 40px;
+  min-height: 140px;
+  background: #ffffff;
+  border: 2px solid #e2ece9;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 6px 20px rgba(15, 76, 92, 0.05);
+
+  &:hover {
+    border-color: #0f4c5c;
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(15, 76, 92, 0.1);
+
+    .arrow-icon {
+      transform: translateX(8px);
+      color: #0f4c5c;
+    }
+  }
+
+  .card-icon-wrapper {
+    width: 88px;
+    height: 88px;
+    min-width: 88px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 32px;
+    box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.8);
+
+    .decorative-icon {
+      font-size: 46px;
+    }
+  }
+
+  .doctor-icon-bg {
+    background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+  }
+
+  .ai-icon-bg {
+    background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 100%);
+  }
+
+  .card-content {
+    flex-grow: 1;
+
+    h3 {
+      margin: 0 0 8px 0;
+      color: #0f4c5c;
+      font-size: 24px;
+      font-weight: 750;
+    }
+
+    p {
+      margin: 0;
+      color: #64748b;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+  }
+
+  .arrow-wrapper {
+    margin-left: 24px;
+    
+    .arrow-icon {
+      font-size: 28px;
+      color: #94a3b8;
+      font-weight: bold;
+      transition: all 0.2s ease;
+      display: inline-block;
+    }
+  }
+}
+  .welcome-subtitle {
+    color: #5c768d;
+    font-size: 25px;
+    font-weight: 400;
+  }
+   .welcome-title {
+    color: #15958a; /* Rich medical teal theme color */
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+
+  }

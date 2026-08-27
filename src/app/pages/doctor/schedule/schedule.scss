@@ -1,0 +1,134 @@
+.schedule-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 30px auto 60px auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.top-nav {
+  margin-bottom: 20px;
+  .back-btn {
+    background: transparent;
+    border: none;
+    color: #5c768d;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    &:hover { color: #0f4c5c; }
+  }
+}
+
+.schedule-header {
+  margin-bottom: 30px;
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f0f7f6;
+    border: 1px solid #d2dedb;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+    span { color: #0f4c5c; font-size: 13px; font-weight: 650; }
+  }
+  h1 { color: #0f4c5c; font-size: 36px; font-weight: 800; margin-bottom: 8px; }
+  p { color: #5c768d; font-size: 16px; }
+}
+
+.doctors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  .doctor-card {
+    background: #ffffff;
+    border: 2px solid #e2ece9;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(15, 76, 92, 0.02);
+    transition: all 0.2s ease;
+
+    &:hover {
+      border-color: #0f4c5c;
+      transform: translateY(-2px);
+    }
+
+    .doc-info {
+      h3 {
+        color: #0f4c5c;
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+      .spec {
+        color: #64748b;
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 8px;
+      }
+      .timing {
+        color: #0f4c5c;
+        font-size: 14px;
+        font-weight: 600;
+      }
+    }
+
+    .book-btn {
+      background: #0f4c5c;
+      color: #ffffff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 14px;
+      font-weight: 650;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+
+      &:hover {
+        background: #0b3743;
+      }
+
+      &.unavailable {
+        background: #e2e8f0;
+        color: #94a3b8;
+        cursor: not-allowed;
+        &:hover { background: #e2e8f0; }
+      }
+    }
+  }
+}
+
+// Responsive Design for Mobile
+@media (max-width: 600px) {
+  .doctor-card {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 16px;
+
+    .book-btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+}
+.schedule-header{
+    margin-bottom: 30px;
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: #f0f7f6;
+    border: 1px solid #d2dedb;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+    span { color: #15958a;; font-size: 13px; font-weight: 650; }
+  }
+  h1 { color: #15958a; font-size: 36px; font-weight: 800; margin-bottom: 8px; }
+  p { color: #5c768d; font-size: 16px; font-weight: 400; }
+}
+

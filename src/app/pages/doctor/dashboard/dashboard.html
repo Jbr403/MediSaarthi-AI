@@ -1,1 +1,50 @@
-<p>dashboard works!</p>
+<div class="dashboard-container">
+  <header class="dashboard-header">
+    <h1>Doctor Dashboard</h1>
+    <p>Welcome back! Here is your patient queue and summary overview.</p>
+  </header>
+
+  <!-- Statistics Grid Cards -->
+  <div class="stats-grid">
+    <div *ngFor="let stat of stats" class="stat-card">
+      <div class="stat-icon">{{ stat.icon }}</div>
+      <div class="stat-content">
+        <h3>{{ stat.value }}</h3>
+        <p>{{ stat.label }}</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recent Patients Section -->
+  <div class="patients-section">
+    <h2>Recent Patients</h2>
+    <div class="table-responsive">
+      <table class="patient-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Department</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let patient of recentPatients" (click)="selectPatient(patient)">
+            <td><strong>{{ patient.name }}</strong></td>
+            <td>{{ patient.age }}</td>
+            <td>{{ patient.department }}</td>
+            <td>
+              <span class="status-badge" [ngClass]="patient.statusClass">
+                {{ patient.status }}
+              </span>
+            </td>
+            <td>
+              <button class="review-btn">Review Profile</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

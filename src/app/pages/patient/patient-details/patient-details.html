@@ -1,0 +1,122 @@
+<div class="details-container">
+  
+  <!-- Top Navigation -->
+  <div class="top-nav">
+    <button class="back-btn" (click)="goBack()">← Back</button>
+  </div>
+
+  <!-- Header -->
+  <header class="details-header">
+    
+    <h1>Patient Details</h1>
+    <p>Please provide your basic medical and personal profile information .</p>
+  </header>
+
+  <!-- Details Form -->
+  <form (ngSubmit)="onSubmit()" class="details-form">
+    
+    <div class="form-grid">
+      
+      <!-- Full Name -->
+      <div class="form-group full-width">
+        <label>Full Name *</label>
+        <input 
+          type="text" 
+          [(ngModel)]="patientDetails.fullName" 
+          name="fullName" 
+          placeholder="Enter your full name" 
+          required 
+        />
+      </div>
+
+      <!-- Age -->
+      <div class="form-group">
+        <label>Age (Years) *</label>
+        <input 
+          type="number" 
+          [(ngModel)]="patientDetails.age" 
+          name="age" 
+          placeholder="e.g. 28" 
+          required 
+        />
+      </div>
+
+      <!-- Gender -->
+      <div class="form-group">
+        <label>Gender *</label>
+        <select [(ngModel)]="patientDetails.gender" name="gender" required>
+          <option value="" disabled selected>Select gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <!-- Height -->
+      <div class="form-group">
+        <label>Height (cm / ft)</label>
+        <input 
+          type="text" 
+          [(ngModel)]="patientDetails.height" 
+          name="height" 
+          placeholder="e.g. 175 cm" 
+        />
+      </div>
+
+      <!-- Weight -->
+      <div class="form-group">
+        <label>Weight (kg / lbs)</label>
+        <input 
+          type="text" 
+          [(ngModel)]="patientDetails.weight" 
+          name="weight" 
+          placeholder="e.g. 70 kg" 
+        />
+      </div>
+
+      <!-- Contact Number -->
+      <div class="form-group full-width">
+        <label>Contact Number *</label>
+        <input 
+          type="tel" 
+          [(ngModel)]="patientDetails.contact" 
+          name="contact" 
+          placeholder="Enter phone number" 
+          required 
+        />
+      </div>
+
+      <!-- Existing Conditions -->
+      <div class="form-group full-width">
+        <label>Existing Medical Conditions</label>
+        <textarea 
+          [(ngModel)]="patientDetails.existingConditions" 
+          name="existingConditions" 
+          rows="2" 
+          placeholder="e.g. Diabetes, Hypertension (or type None)"
+        ></textarea>
+      </div>
+
+      <!-- Allergies -->
+      <div class="form-group full-width">
+        <label>Allergies</label>
+        <textarea 
+          [(ngModel)]="patientDetails.allergies" 
+          name="allergies" 
+          rows="2" 
+          placeholder="e.g. Penicillin, Peanuts (or type None)"
+        ></textarea>
+      </div>
+
+    </div>
+
+    <!-- Action Footer -->
+    <div class="action-footer">
+      <button type="submit" class="continue-btn">
+        Continue to Explain Problem →
+      </button>
+    </div>
+
+  </form>
+
+</div>

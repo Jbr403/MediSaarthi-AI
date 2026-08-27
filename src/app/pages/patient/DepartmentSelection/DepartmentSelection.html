@@ -1,0 +1,28 @@
+<div class="dept-container">
+  
+  <div class="top-nav">
+    <button class="back-btn" (click)="goBack()">← Back</button>
+  </div>
+
+  <header class="dept-header">
+    <h1>Select Department</h1>
+    <p>Choose the medical department that best fits your current health concern.</p>
+  </header>
+
+  <!-- Department Grid -->
+  <div class="dept-grid">
+    <div 
+      class="dept-card" 
+      *ngFor="let dept of departments"
+      [class.selected]="selectedDepartment === dept.id"
+      (click)="selectDepartment(dept.id)"
+    >
+      <div class="dept-icon">{{ dept.icon }}</div>
+      <div class="dept-info">
+        <h3>{{ dept.name }}</h3>
+        <p>{{ dept.desc }}</p>
+      </div>
+    </div>
+  </div>
+
+</div>

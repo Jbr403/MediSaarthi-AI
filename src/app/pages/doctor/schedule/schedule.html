@@ -1,0 +1,28 @@
+<div class="schedule-container">
+  <div class="top-nav">
+    <button class="back-btn" (click)="goBack()">← Back</button>
+  </div>
+
+  <header class="schedule-header">
+    
+    <br>
+    <h1>Select a Doctor</h1>
+    <p>Choose an available specialist for your chosen department.</p>
+  </header>
+
+  <div class="doctors-list">
+    <div class="doctor-card" *ngFor="let doc of doctors">
+      <div class="doc-info">
+        <h3>{{ doc.name }}</h3>
+        <p class="spec">{{ doc.specialty }}</p>
+        <p class="timing">🕒 {{ doc.timing }} ({{ doc.days }})</p>
+      </div>
+      <button 
+        class="book-btn" 
+        [class.unavailable]="!doc.available"
+        (click)="bookSlot(doc)">
+        {{ doc.available ? 'Book Slot' : 'Unavailable' }}
+      </button>
+    </div>
+  </div>
+</div>

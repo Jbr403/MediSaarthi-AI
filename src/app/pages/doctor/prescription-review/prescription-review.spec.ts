@@ -1,21 +1,29 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { PrescriptionReview } from './prescription-review';
+import { PrescriptionReviewComponent } from './prescription-review';
+import { provideRouter } from '@angular/router';
 
-describe('PrescriptionReview', () => {
-  let component: PrescriptionReview;
-  let fixture: ComponentFixture<PrescriptionReview>;
+describe('PrescriptionReviewComponent', () => {
+  let component: PrescriptionReviewComponent;
+  let fixture: ComponentFixture<PrescriptionReviewComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [PrescriptionReview],
-    }).compileComponents();
+      imports: [PrescriptionReviewComponent],
+      providers: [provideRouter([])]
+    })
+    .compileComponents();
 
-    fixture = TestBed.createComponent(PrescriptionReview);
+    fixture = TestBed.createComponent(PrescriptionReviewComponent);
     component = fixture.componentInstance;
-    await fixture.whenStable();
+    fixture.detectChanges();
   });
 
-  it('should create', () => {
+  it('should create the prescription review component', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should initialize with default patient values', () => {
+    expect(component.patientName).toBeDefined();
+    expect(component.isFirstVisit).toBe(false); // Changed from toBeFalse() to be universally compatible
   });
 });

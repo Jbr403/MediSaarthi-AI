@@ -6,9 +6,10 @@
     "types": [
       "vitest/globals"
     ]
+    
   },
   "include": [
     "src/**/*.d.ts",
     "src/**/*.spec.ts"
-, "src/app/pages/patient/patient-login/patient-login.spec.ts"  ]
+, "src/app/pages/patient/patient-login/patient-login.spec.ts", "src/app/pages/patient/DepartmentSelection/DepartmentSelection.ts"  ]
 }

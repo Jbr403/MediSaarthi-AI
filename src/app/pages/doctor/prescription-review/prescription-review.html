@@ -1,1 +1,24 @@
-<p>prescription-review works!</p>
+<div class="review-container">
+  <h2>Doctor Prescription Review</h2>
+  <p>Patient: <strong>{{ patientName }}</strong> | Department: <strong>{{ department }}</strong></p>
+
+  <!-- First-Time Visit Notice Banner (Triggered when patient clicks Skip) -->
+  <div *ngIf="isFirstVisit" class="first-visit-alert">
+    ⚠️ <strong>First-Time Visitor Notice:</strong> The patient has skipped uploading past medical records. Please conduct an initial clinical assessment, take vitals, and build a fresh prescription below.
+  </div>
+
+  <!-- Standard Diagnosis & Prescription Section -->
+  <div class="card">
+    <h3>Clinical Status / AI Report</h3>
+    <p>{{ aiDiagnosis }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Prescription Management</h3>
+    <div *ngFor="let med of medicines" class="med-row">
+      <span>{{ med.name }} - {{ med.dosage }}</span>
+    </div>
+  </div>
+
+  <button class="approve-btn" (click)="approvePrescription()">Approve & Finalize</button>
+</div>

@@ -4,129 +4,111 @@ import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 
 @Component({
-  selector: 'app-patient-login',
-  standalone: true,
+  selector: 'app-patient-login',
+  standalone: true,
 
- imports: [
-  CommonModule,
-  FormsModule
+ imports: [
+  CommonModule,
+  FormsModule
 ],
 
-  templateUrl: './patient-login.html',
-  styleUrl: './patient-login.scss'
+  templateUrl: './patient-login.html',
+  styleUrl: './patient-login.scss'
 })
 export class PatientLoginComponent {
 
-  // Login is shown first
-  isLogin = true;
+  // Login is shown first
+  isLogin = true;
 
-  // Password visibility
-  showPassword = false;
-
-
-  // Login information
-  loginData = {
-
-    email: '',
-
-    password: ''
-
-  };
+  // Password visibility
+  showPassword = false;
 
 
-  // Registration information
-  registerData = {
+  // Login information
+  loginData = {
 
-    fullName: '',
+    email: '',
 
-    email: '',
+    password: ''
 
-    password: '',
-
-    confirmPassword: '',
-
-    termsAccepted: false
-
-  };
+  };
 
 
-  constructor(
-    private router: Router
-  ) {}
+  // Registration information
+  registerData = {
+
+    fullName: '',
+
+    email: '',
+
+    password: '',
+
+    confirmPassword: '',
+
+    termsAccepted: false
+
+  };
 
 
-  // ==========================================
-  // SHOW LOGIN
-  // ==========================================
-
-  showLogin(): void {
-
-    this.isLogin = true;
-
-  }
+  constructor(
+    private router: Router
+  ) {}
 
 
-  // ==========================================
-  // SHOW REGISTER
-  // ==========================================
+  // ==========================================
+  // SHOW LOGIN
+  // ==========================================
 
-  showRegister(): void {
+  showLogin(): void {
 
-    this.isLogin = false;
+    this.isLogin = true;
 
-  }
-
-
-  // ==========================================
-  // TOGGLE
-  // ==========================================
-
-  toggleAuthMode(): void {
-
-    this.isLogin = !this.isLogin;
-
-  }
+  }
 
 
-  // ==========================================
-  // PASSWORD
-  // ==========================================
+  // ==========================================
+  // SHOW REGISTER
+  // ==========================================
 
-  togglePassword(): void {
+  showRegister(): void {
 
-    this.showPassword =
-      !this.showPassword;
+    this.isLogin = false;
 
-  }
+  }
 
 
-  // ==========================================
+  // ==========================================
+  // TOGGLE
+  // ==========================================
+
+  toggleAuthMode(): void {
+
+    this.isLogin = !this.isLogin;
+
+  }
+
+
+  // ==========================================
+  // PASSWORD
+  // ==========================================
+
+  togglePassword(): void {
+
+    this.showPassword =
+      !this.showPassword;
+
+  }
+
+// ==========================================
   // LOGIN
   // ==========================================
 
   login(): void {
+    console.log('Patient Login');
+    console.log('Email / Phone:', this.loginData.email);
 
-    console.log(
-      'Patient Login'
-    );
-
-    console.log(
-      'Email / Phone:',
-      this.loginData.email
-    );
-
-    /*
-      Backend authentication
-      will be connected later.
-
-      Successful login:
-
-      → Patient Home
-    */
-
-    // Later:
-    // this.router.navigate(['/patient/home']);
-
+    // Navigates straight to Patient Details after login
+    this.router.navigate(['/patient/details']);
   }
 
 
@@ -135,99 +117,68 @@ export class PatientLoginComponent {
   // ==========================================
 
   register(): void {
-
     if (
       this.registerData.password !==
       this.registerData.confirmPassword
     ) {
-
-      alert(
-        'Passwords do not match.'
-      );
-
+      alert('Passwords do not match.');
       return;
-
     }
 
-
-    if (
-      !this.registerData.termsAccepted
-    ) {
-
-      alert(
-        'Please accept the Terms & Privacy Policy.'
-      );
-
+    if (!this.registerData.termsAccepted) {
+      alert('Please accept the Terms & Privacy Policy.');
       return;
-
     }
 
+    console.log('Patient Registration');
+    console.log('Name:', this.registerData.fullName);
+    console.log('Email / Phone:', this.registerData.email);
 
-    console.log(
-      'Patient Registration'
-    );
-
-    console.log(
-      'Name:',
-      this.registerData.fullName
-    );
-
-    console.log(
-      'Email / Phone:',
-      this.registerData.email
-    );
-
-    /*
-      Backend registration
-      will be connected later.
-
-      Successful registration:
-
-      → Patient Home
-    */
-
+    // Navigates straight to Patient Details after registration
+    this.router.navigate(['/patient/details']);
   }
 
 
-  // ==========================================
-  // FORGOT PASSWORD
-  // ==========================================
 
-  forgotPassword(): void {
+  // ==========================================
+  // FORGOT PASSWORD
+  // ==========================================
 
-    console.log(
-      'Forgot Password clicked'
-    );
+  forgotPassword(): void {
 
-  }
+    console.log(
+      'Forgot Password clicked'
+    );
 
-
-  // ==========================================
-  // SOCIAL LOGIN
-  // ==========================================
-
-  socialLogin(
-    provider: string
-  ): void {
-
-    console.log(
-      'Social Login:',
-      provider
-    );
-
-  }
+  }
 
 
-  // ==========================================
-  // BACK TO WELCOME
-  // ==========================================
+  // ==========================================
+  // SOCIAL LOGIN
+  // ==========================================
 
-  goBack(): void {
+  socialLogin(
+    provider: string
+  ): void {
 
-    this.router.navigate([
-      '/welcome'
-    ]);
+    console.log(
+      'Social Login:',
+      provider
+    );
 
-  }
+  }
 
-}
+
+  // ==========================================
+  // BACK TO WELCOME
+  // ==========================================
+
+  goBack(): void {
+
+    this.router.navigate([
+      '/welcome'
+    ]);
+
+  }
+
+} 
